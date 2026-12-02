@@ -9,7 +9,7 @@
 <!-- PRESENTATION TITLE -->
 <h1 align="center">
 Hello, I'm Sebastian Vasquez!
-	<a href="https://github.com/Bouaskaoun" target="_self">
+	<a href="https://github.com/svasquezs1" target="_self">
 		<img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="30">
 	</a>
 </h1>
@@ -53,6 +53,66 @@ where logic meets creativity to build the digital future. 🔐💻✨"
 
 
 <!---------------------------------------------------------------------------------------------------------------------------------------------------------------------- -->
+<!-- CERTIFICATES -->
+* <h2> Certificates 🎓 </h2>
+
+<h3 align="center">Hack4u</h3>
+
+<!-- Click on a certificate to open the official verification page -->
+<table align="center">
+  <tr>
+    <td align="center" width="33%">
+      <a href="https://hack4u.io/certificate/4418-0120-7619-9391" target="_blank">
+        <img src="certificates/hack4u-introduccion-a-linux.jpg" alt="Hack4u - Introducción a Linux" width="100%">
+      </a>
+      <br><sub><b>Introducción a Linux</b></sub>
+    </td>
+    <td align="center" width="33%">
+      <a href="https://hack4u.io/certificate/9418-9039-6838-6740" target="_blank">
+        <img src="certificates/hack4u-arch-linux-desde-cero.jpg" alt="Hack4u - Arch Linux desde Cero" width="100%">
+      </a>
+      <br><sub><b>Arch Linux desde Cero</b></sub>
+    </td>
+    <td align="center" width="33%">
+      <a href="https://hack4u.io/certificate/3485-2981-0934-7430" target="_blank">
+        <img src="certificates/hack4u-personalizacion-de-linux.jpg" alt="Hack4u - Personalización de Linux" width="100%">
+      </a>
+      <br><sub><b>Personalización de Linux</b></sub>
+    </td>
+  </tr>
+</table>
+
+<h3 align="center">Hola Mundo</h3>
+
+<table align="center">
+  <tr>
+    <td align="center" width="33%">
+      <a href="https://academia.holamundo.io/certificates/ecbajyi4cx" target="_blank">
+        <img src="certificates/holamundo-git-github.png" alt="Hola Mundo - Ultimate GIT + GITHUB" width="100%">
+      </a>
+      <br><sub><b>Ultimate GIT + GITHUB</b></sub>
+    </td>
+    <td align="center" width="33%">
+      <a href="https://academia.holamundo.io/certificates/xo4tkgcizo" target="_blank">
+        <img src="certificates/holamundo-sql-sin-fronteras.png" alt="Hola Mundo - SQL: Sin Fronteras" width="100%">
+      </a>
+      <br><sub><b>SQL: Sin Fronteras</b></sub>
+    </td>
+    <td align="center" width="33%">
+      <a href="https://academia.holamundo.io/certificates/yonsu2ncxb" target="_blank">
+        <img src="certificates/holamundo-prompt-engineering.png" alt="Hola Mundo - Aprende Prompt Engineering" width="100%">
+      </a>
+      <br><sub><b>Aprende Prompt Engineering</b></sub>
+    </td>
+  </tr>
+</table>
+
+<p align="center"><sub>Click on any certificate to verify it on the official site.</sub></p>
+<hr>
+<!---------------------------------------------------------------------------------------------------------------------------------------------------------------------- -->
+
+
+<!---------------------------------------------------------------------------------------------------------------------------------------------------------------------- -->
 <!-- APARTADO DE LOS CANALES PARA CONTACTARME -->
 <br/>
 <h2 align="center" >Connect with me <img src='https://raw.githubusercontent.com/ShahriarShafin/ShahriarShafin/main/Assets/handshake.gif' width="90px" height="auto" style="margin-right: 10px;"></h2>
@@ -63,7 +123,7 @@ where logic meets creativity to build the digital future. 🔐💻✨"
 	<img src="https://img.icons8.com/doodle/40/000000/github--v1.png"></a>
         <a style="margin-left: 10px;" target="_blank" href="https://www.instagram.com/sebas_11m?igsh=MXZreDU5dGtudGhmNg%3D%3D&utm_source=qr">
 	<img src="https://img.icons8.com/doodle/40/000000/instagram-new--v2.png"></a>
-	<a style="margin-left: 10px;" target="_blank" href="https://www.icloud.com/00-feston-grumete@icloud.com">
+	<a style="margin-left: 10px;" target="_blank" href="mailto:00-feston-grumete@icloud.com">
 	<img src="https://img.icons8.com/doodle/40/000000/icloud.png"></a>
       </div>
 </p>
